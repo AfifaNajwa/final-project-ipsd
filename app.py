@@ -7,10 +7,10 @@ import streamlit as st
 from supabase import create_client
 
 # Sesuaikan dengan skema buatan Role 2 (kiri: nama di app, kanan: nama di Supabase)
-TABLE = "fact_earthquake"
+TABLE = "earthquake_events"
 COLS = {
     "event_id": "event_id",
-    "event_time": "event_time",   # timestamptz, UTC
+    "event_time": "time_utc",   # timestamptz, UTC
     "magnitude": "magnitude",
     "depth_km": "depth_km",
     "latitude": "latitude",
